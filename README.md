@@ -1,5 +1,4 @@
-<h1>Creación de un Portafolio</h1>**
-
+**<h1>Creación de un Portafolio</h1>**
 🎨 Mi experiencia con Front-End en Alura Store
 Este proyecto fue mi primer acercamiento real a cómo se construyen las páginas que usamos todos los días. Más que solo teoría, 
 me metí de lleno a tocar el código y ver cómo cada pequeño cambio que hacía en la estructura de Alura Store transformaba la página por completo.
