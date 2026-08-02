@@ -6,3 +6,5 @@ me metí de lleno a tocar el código y ver cómo cada pequeño cambio que hacía
 Lo que más me marcó fue darme cuenta de que el Front-End no es solo que algo se vea "bonito", sino entender cómo se siente el usuario al navegar. 
 Aprendí a editar elementos en vivo y a ver cómo la lógica se conecta con lo visual. Al final, me quedo con la satisfacción de haber entendido, 
 de primera mano, que nosotros como desarrolladores somos el puente entre los datos y la gente que los usa. Fue una experiencia increíble para abrirme los ojos a este mundo digital
+
+[**👉¡VER!**](https://portafolio-e5dmxcj84-boris-projects-21dced5f.vercel.app/index.html)
